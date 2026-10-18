@@ -8,7 +8,7 @@
 
 ### Experience
 - Software Developer @ TOCA Football (April 2026 - Present) ⚽
-- [PeterPortal](https://github.com/icssc/peterportal-client) Software Developer @ ICS Student Council (November 2024 - Present) 🐜
+- [AntAlmanac Planner](https://github.com/icssc/AntAlmanac) (f.k.a. [PeterPortal](https://github.com/icssc/peterportal-client)) Software Developer @ ICS Student Council (November 2024 - Present) 🐜
 - Vice President & Webmaster @ Anteater Adventure Club (September 2025 - May 2026) ⛺
 - SWE Intern @ Beach Point Capital Management (July 2025 - August 2025) 🏖️
 
