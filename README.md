@@ -7,7 +7,7 @@
 - Love playing soccer and rock climbing ⚽
 
 ### Experience
-- Software Developer @ TOCA Football (April 2026 - Present) ⚽
+- Junior Software Developer @ TOCA Football (April 2026 - Present) ⚽
 - [AntAlmanac Planner](https://github.com/icssc/AntAlmanac) (f.k.a. [PeterPortal](https://github.com/icssc/peterportal-client)) Software Developer @ ICS Student Council (November 2024 - Present) 🐜
 - SWE Intern @ Beach Point Capital Management (July 2025 - August 2025) 🏖️
 
